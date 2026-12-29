@@ -1,0 +1,28 @@
+{
+  "flashlight": {
+    "id": "flashlight",
+    "name": "強光手電筒",
+    "type": "weapon",
+    "desc": "照射怪物眼睛，造成較高傷害。",
+    "atk_bonus": 10
+  },
+  "potion_hp": {
+    "id": "potion_hp",
+    "name": "神奇繃帶",
+    "type": "heal",
+    "desc": "恢復 50 點生命值。",
+    "heal_amount": 50
+  },
+  "red_battery": {
+    "id": "red_battery",
+    "name": "紅色電池",
+    "type": "key",
+    "desc": "可以用來啟動幼兒園的左邊發電機。"
+  },
+  "keycard_yellow": {
+    "id": "keycard_yellow",
+    "name": "黃色門禁卡",
+    "type": "key",
+    "desc": "開啟幼兒園深處大門的卡片。"
+  }
+}

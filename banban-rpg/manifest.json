@@ -1,0 +1,9 @@
+{
+  "name": "斑斑幼兒園：救援大作戰",
+  "short_name": "斑斑救援RPG",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#111827",
+  "theme_color": "#1f2937"
+}

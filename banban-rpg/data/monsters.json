@@ -1,0 +1,42 @@
+[
+  {
+    "id": "jumbo_josh",
+    "name_zh": "大個子喬許",
+    "name_en": "Jumbo Josh",
+    "image_url": "",
+    "color": "#2ecc71",
+    "hp": 120,
+    "maxHp": 120,
+    "atk": 18,
+    "exp": 60,
+    "gold": 40,
+    "drop_item": "red_battery",
+    "skills": [
+      {
+        "name": "重砸地面",
+        "warning_text": "大個子喬許（Jumbo Josh）舉起了雙手，準備重砸地面！快點擊「防禦」！",
+        "damage_multiplier": 2.2
+      }
+    ]
+  },
+  {
+    "id": "opila_bird",
+    "name_zh": "奧皮拉鳥",
+    "name_en": "Opila Bird",
+    "image_url": "",
+    "color": "#e91e63",
+    "hp": 80,
+    "maxHp": 80,
+    "atk": 14,
+    "exp": 40,
+    "gold": 25,
+    "drop_item": "keycard_yellow",
+    "skills": [
+      {
+        "name": "高速俯衝",
+        "warning_text": "奧皮拉鳥張開了翅膀，準備高速俯衝！快點擊「防禦」！",
+        "damage_multiplier": 1.8
+      }
+    ]
+  }
+]
